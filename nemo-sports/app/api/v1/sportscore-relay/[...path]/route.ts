@@ -1,7 +1,7 @@
 /** Bounded compatibility relay. Does not evade upstream access controls.
  * Disabled unless explicitly enabled by an operator with permission to use it.
  */
-export const runtime = "edge";
+export const runtime = "nodejs";
 
 const ALLOWED = new Set([
   "matches",
